@@ -160,5 +160,396 @@ Aplikasi Sistem Informasi TCari ini akan berfungi dengan spesifikasi :
 <br>
 <h3>3 DESKRIPSI UMUM KEBUTUHAN</h3>
 <h4>3.1 Deskripsi Fungsional</h4>
-<h5>3.1.1 Use Case Diagram</h5>
+<h4>3.1.1 Use Case Diagram</h4>
 <img src="https://cloud.githubusercontent.com/assets/16316048/26069502/44a5814c-39cb-11e7-8f68-1540f111a839.png" />
+
+<h4>3.1.2. Fungsi 1: Melihat Informasi Barang Hilang</h4>
+<table>
+  <tr>
+    <td>Kode</td>
+    <td>UC-001</td>
+  </tr>
+  <tr>
+    <td>Nama Use Case</td>
+    <td>Melihat Informasi Barang Hilang</td>
+  </tr>
+  <tr>
+    <td>Deskripsi</td>
+    <td>Use Case ini termasuk perluasan dari Use Case Mengelola Informasi Barang Hilang dimana use case ini berguna untuk melihat suatu informasi terkait barang yang hilang</td>
+  </tr>
+  <tr>
+    <td>Aktor</td>
+    <td>User<br>Admin</td>
+  </tr>
+  
+  <tr>
+    <td>Kondisi Awal</td>
+    <td>Data sudah tersedia dalam database</td>
+  </tr>
+  <tr>
+    <td>Alur Normal:</td>
+    <td>
+      <ol><li>Pengguna masuk ke halaman utama sistem informasi TCari</li>
+		<li>Sistem menampilkan pilihan menu yang dapat dilakukan di laman utama sistem informasi TCari</li>
+		<li>Pengguna memilih pilihan Tolong Temukan</li>
+		<li>Sistem menampilkan informasi barang hilang yang ada di database.</li></ol>
+    </td>
+  </tr>
+  <tr>
+    <td>Alur Alternatif:</td>
+  	<td>  3a. Pengguna memasukkan kata kunci pencarian dalam kolom pencarian </td>
+  </tr>
+  <tr>
+    <td>Kondisi Akhir</td>
+    <td>Pengguna sudah memiliki akun yang terdaftar didalam database pada sistem</td>
+  </tr>
+</table>
+
+<h4>3.1.3 Fungsi 2: Menambah Informasi Barang Hilang</h4>
+<table>
+  <tr>
+    <td>Kode</td>
+    <td>UC-002</td>
+  </tr>
+  <tr>
+    <td>Nama Use Case</td>
+    <td>Menambah Informasi Barang Hilang</td>
+  </tr>
+  <tr>
+    <td>Deskripsi</td>
+    <td>Use Case ini termasuk perluasan dari Use Case Mengelola Informasi Barang  Hilang dimana use case ini berguna untuk menambah informasi barang barang hilang ke dalam database</td>
+  </tr>
+  <tr>
+    <td>Aktor</td>
+    <td>User<br>Admin</td>
+  </tr>
+  
+  <tr>
+    <td>Kondisi Awal</td>
+    <td>Data barang belum ada di database barang</td>
+  </tr>
+  <tr>
+    <td>Alur Normal:</td>
+    <td>
+      <ol></li>Pengguna masuk ke halaman Tambah Barang Hilang</li>
+</li>Sistem menampilkan form Tambah Informasi Barang Hilang </li>
+</li>Pengguna mengisi form yang ditampilkan dengan beberapa inputan baru dan mengirimkan kembali ke sistem.</li>
+</li>Sistem menambahkan data ke dalam database dan sistem mengembalikan ke halaman Tolong Temukan.</li>
+</ol>
+    </td>
+  </tr>
+  <tr>
+    <td>Alur Alternatif:</td>
+  	<td>-</td>
+  </tr>
+  <tr>
+    <td>Kondisi Akhir</td>
+    <td>Terjadi perekaman data barang ke dalam database</td>
+  </tr>
+</table>
+
+<h4>3.1.4 Fungsi 3: Mengubah Informasi Barang Hilang</h4>
+<table>
+  <tr>
+    <td>Kode</td>
+    <td>UC-003</td>
+  </tr>
+  <tr>
+    <td>Nama Use Case</td>
+    <td>Mengubah Informasi Barang Hilang</td>
+  </tr>
+  <tr>
+    <td>Deskripsi</td>
+    <td>Use Case ini termasuk perluasan dari Use Case Mengelola Informasi Barang  Hilang dimana use case ini berguna untuk mengubah informasi barang hilang yang ada di database</td>
+  </tr>
+  <tr>
+    <td>Aktor</td>
+    <td>User<br>Admin</td>
+  </tr>
+  
+  <tr>
+    <td>Kondisi Awal</td>
+    <td>Data ada di database barang</td>
+  </tr>
+  <tr>
+    <td>Alur Normal:</td>
+    <td>
+      <ol><li>Pengguna masuk ke halaman Barang Hilang</li>
+<li>Sistem menampilkan halaman Barang Hilang </li>
+<li>Pengguna memilih data barang yang ingin diubah</li>
+<li>Sistem menampilkan data barang yang dipilih</li>
+<li>Pengguna mengisi form yang ditampilkan dengan beberapa inputan baru dan mengirimkan kembali ke sistem.</li>
+<li>Sistem menambahkan data ke dalam database dan sistem mengembalikan ke halaman Barang Hilang.</li>
+</ol>
+    </td>
+  </tr>
+  <tr>
+    <td>Alur Alternatif:</td>
+  	<td>-</td>
+  </tr>
+  <tr>
+    <td>Kondisi Akhir</td>
+    <td>Terjadi perekaman data barang yang sudah diubah ke dalam database</td>
+  </tr>
+</table>
+
+<h4>3.1.5 Fungsi 4: Melihat Informasi Barang Temuan</h4>
+<table>
+  <tr>
+    <td>Kode</td>
+    <td>UC-004</td>
+  </tr>
+  <tr>
+    <td>Nama Use Case</td>
+    <td>Melihat Informasi Barang Temuan</td>
+  </tr>
+  <tr>
+    <td>Deskripsi</td>
+    <td>Usecase ini berguna untuk melihat informasi barang temuan yang ada di database</td>
+  </tr>
+  <tr>
+    <td>Aktor</td>
+    <td>User<br>Admin</td>
+  </tr>
+  
+  <tr>
+    <td>Kondisi Awal</td>
+    <td>Data sudah tersedia dalam database</td>
+  </tr>
+  <tr>
+    <td>Alur Normal:</td>
+    <td>
+      <ol><li>Pengguna masuk ke halaman utama sistem informasi TCari</li>
+<li>Sistem menampilkan pilihan menu yang dapat dilakukan di laman utama sistem informasi TCari</li>
+<li>Pengguna memilih pilihan Cari Barang Hilang</li>
+<li>Sistem menampilkan informasi barang hilang yang ada di database.</li>
+</ol>
+    </td>
+  </tr>
+  <tr>
+    <td>Alur Alternatif:</td>
+  	<td>3a. Pengguna memasukkan kata kunci pencarian dalam kolom pencarian</td>
+  </tr>
+  <tr>
+    <td>Kondisi Akhir</td>
+    <td>Data ditampilkan kepada pengguna</td>
+  </tr>
+</table>
+
+<h4>3.1.6 Fungsi 5: Menambah Informasi Barang Temuan</h4>
+<table>
+  <tr>
+    <td>Kode</td>
+    <td>UC-005</td>
+  </tr>
+  <tr>
+    <td>Nama Use Case</td>
+    <td>Menambah Informasi Barang Temuan</td>
+  </tr>
+  <tr>
+    <td>Deskripsi</td>
+    <td>Use Case ini termasuk perluasan dari Use Case Mengelola Informasi Barang  Temuan dimana use case ini berguna untuk menambah informasi barang temuan ke dalam database</td>
+  </tr>
+  <tr>
+    <td>Aktor</td>
+    <td>User<br>Admin</td>
+  </tr>
+  
+  <tr>
+    <td>Kondisi Awal</td>
+    <td>Data barang belum ada di database barang</td>
+  </tr>
+  <tr>
+    <td>Alur Normal:</td>
+    <td>
+      <ol><li>Pengguna masuk ke halaman Tambah Barang Temuan</li>
+<li>Sistem menampilkan form Tambah Informasi Barang Temuan </li>
+<li>Pengguna mengisi form yang ditampilkan dengan beberapa inputan baru dan mengirimkan kembali ke sistem.</li>
+<li>Sistem menambahkan data ke dalam database dan sistem mengembalikan ke halaman Cari Barang Hilang.</li>
+</ol>
+    </td>
+  </tr>
+  <tr>
+    <td>Alur Alternatif:</td>
+  	<td>-</td>
+  </tr>
+  <tr>
+    <td>Kondisi Akhir</td>
+    <td>Terjadi perekaman data barang ke dalam database</td>
+  </tr>
+</table>
+
+<h4>3.1.7 Fungsi 6: Mengubah Informasi Barang Temuan</h4>
+<table>
+  <tr>
+    <td>Kode</td>
+    <td>UC-006</td>
+  </tr>
+  <tr>
+    <td>Nama Use Case</td>
+    <td>Mengubah Informasi Barang Temuan</td>
+  </tr>
+  <tr>
+    <td>Deskripsi</td>
+    <td>Use Case ini termasuk perluasan dari Use Case Mengelola Informasi Barang  Temuan dimana use case ini berguna untuk menambah informasi barang temuan ke dalam database</td>
+  </tr>
+  <tr>
+    <td>Aktor</td>
+    <td>User<br>Admin</td>
+  </tr>
+  
+  <tr>
+    <td>Kondisi Awal</td>
+    <td>Data ada di database barang</td>
+  </tr>
+  <tr>
+    <td>Alur Normal:</td>
+    <td>
+      <ol><li>Pengguna masuk ke halaman Barang Temuan</li>
+<li>Sistem menampilkan halaman Barang Temuan</li>
+<li>Pengguna memilih barang yang datanya hendak diubah</li>
+<li>Pengguna mengisi form yang ditampilkan dengan beberapa inputan baru dan mengirimkan kembali ke sistem.</li>
+<li>Sistem menambahkan data ke dalam database dan sistem mengembalikan ke halaman Barang Temuan.</li>
+</ol>
+    </td>
+  </tr>
+  <tr>
+    <td>Alur Alternatif:</td>
+  	<td>-</td>
+  </tr>
+  <tr>
+    <td>Kondisi Akhir</td>
+    <td>Terjadi perekaman data barang yang sudah diubah ke dalam database</td>
+  </tr>
+</table>
+
+<h4>3.1.8 Fungsi 7: Melakukan Pengiriman Pesan</h4>
+<table>
+  <tr>
+    <td>Kode</td>
+    <td>UC-007</td>
+  </tr>
+  <tr>
+    <td>Nama Use Case</td>
+    <td>Mengubah Informasi Barang Temuan</td>
+  </tr>
+  <tr>
+    <td>Deskripsi</td>
+    <td>Use Case ini memungkinkan pengguna untuk mengirimkan pesan kepada pengguna lainnya</td>
+  </tr>
+  <tr>
+    <td>Aktor</td>
+    <td>User<br>Admin</td>
+  </tr>
+  
+  <tr>
+    <td>Kondisi Awal</td>
+    <td>Ada pesan yang ingin dikirim</td>
+  </tr>
+  <tr>
+    <td>Alur Normal:</td>
+    <td>
+      <ol><li>Pengguna masuk ke halaman Message</li>
+<li>Sistem menampilkan halaman Message</li>
+<li>Pengguna memilih halaman Kirim Message</li>
+<li>Pengguna mengisi form yang ditampilkan dengan pesan dan pengguna yang dituju dan mengirimkan kembali ke sistem.</li>
+<li>Sistem menambahkan data ke dalam database dan sistem mengembalikan ke halaman Message.</li>
+</ol>
+    </td>
+  </tr>
+  <tr>
+    <td>Alur Alternatif:</td>
+  	<td>-</td>
+  </tr>
+  <tr>
+    <td>Kondisi Akhir</td>
+    <td>Pesan terkirim kepada pengguna yang dituju</td>
+  </tr>
+</table>
+
+<h4>3.1.9 Fungsi 8: Mengubah Data Diri</h4>
+<table>
+  <tr>
+    <td>Kode</td>
+    <td>UC-008</td>
+  </tr>
+  <tr>
+    <td>Nama Use Case</td>
+    <td>Mengubah Data Diri</td>
+  </tr>
+  <tr>
+    <td>Deskripsi</td>
+    <td>Use Case ini memungkinkan pengguna untuk mengubah data diri pengguna</td>
+  </tr>
+  <tr>
+    <td>Aktor</td>
+    <td>User<br>Admin</td>
+  </tr>
+  
+  <tr>
+    <td>Kondisi Awal</td>
+    <td>Data pengguna ada di dalam database</td>
+  </tr>
+  <tr>
+    <td>Alur Normal:</td>
+    <td>
+      <ol><li>Pengguna masuk ke halaman Profil</li>
+<li>Sistem menampilkan halaman Profil</li>
+<li>Pengguna memilih pilihan Update Profil</li>
+<li>Pengguna mengisi form yang ditampilkan dengan data pengguna dan mengirimkan kembali ke sistem.</li>
+<li>Sistem menambahkan data ke dalam database dan sistem mengembalikan ke halaman Profil.</li>
+</ol>
+    </td>
+  </tr>
+  <tr>
+    <td>Alur Alternatif:</td>
+  	<td>-</td>
+  </tr>
+  <tr>
+    <td>Kondisi Akhir</td>
+    <td>Terjadi perekaman data pengguna ke database</td>
+  </tr>
+</table>
+
+<h4>3.1.10 Fungsi 9: Membuat User Baru</h4>
+<table>
+  <tr>
+    <td>Kode</td>
+    <td>UC-009</td>
+  </tr>
+  <tr>
+    <td>Nama Use Case</td>
+    <td>Membuat User Baru</td>
+  </tr>
+  <tr>
+    <td>Deskripsi</td>
+    <td>Use Case ini memungkinkan admin untuk menambah user baru</td>
+  </tr>
+  <tr>
+    <td>Aktor</td>
+    <td>Admin</td>
+  </tr>
+  
+  <tr>
+    <td>Kondisi Awal</td>
+    <td>Data pengguna ada belum tercatat pada database</td>
+  </tr>
+  <tr>
+    <td>Alur Normal:</td>
+    <td>
+      <ol><li>Pengguna masuk ke halaman tambah user</li>
+<li>Sistem menampilkan halaman tambah user</li>
+<li>Pengguna mengisi form yang ditampilkan dengan data pengguna dan mengirimkan kembali ke sistem.</li>
+<li>Sistem menambahkan data ke dalam database dan sistem mengembalikan ke halaman home.</li>
+</ol>
+    </td>
+  </tr>
+  <tr>
+    <td>Alur Alternatif:</td>
+  	<td>-</td>
+  </tr>
+  <tr>
+    <td>Kondisi Akhir</td>
+    <td>Terjadi perekaman data pengguna ke database</td>
+  </tr>
+</table>
