@@ -92,9 +92,10 @@ Perangkat Lunak SI TCari ini mempunyai beberapa fungsi utama, antara lain :
 <li>(SKPL-F4) Dapat melihat informasi barang temuan </li>
 <li>(SKPL-F5) Dapat menambah informasi barang temuan</li>
 <li>(SKPL-F6) Dapat mengubah informasi barang temuan </li>
-<li>(SKPL-F7) Dapat melakukan pengiriman pesan </li>
-<li>(SKPL-F8) Dapat mengubah data diri</li>
-<li>(SKPL-F9) Membuat user baru</li>
+<li>(SKPL-F7) Dapat mengirimkan pesan </li>
+<li>(SKPL-F8) Dapat mengirimkan pesan balasan</li>
+<li>(SKPL-F9) Dapat mengubah data diri</li>
+<li>(SKPL-F10) Membuat user baru</li>
 </ol>
 
 <h4>2.3 Karakteristik Pengguna</h4>
@@ -423,7 +424,7 @@ Aplikasi Sistem Informasi TCari ini akan berfungi dengan spesifikasi :
   </tr>
 </table>
 
-<h4>3.1.8 Fungsi 7: Melakukan Pengiriman Pesan</h4>
+<h4>3.1.8 Fungsi 7: Mengirimkan Pesan</h4>
 <table>
   <tr>
     <td>Kode</td>
@@ -431,7 +432,7 @@ Aplikasi Sistem Informasi TCari ini akan berfungi dengan spesifikasi :
   </tr>
   <tr>
     <td>Nama Use Case</td>
-    <td>Mengubah Informasi Barang Temuan</td>
+    <td>Mengirimkan Pesan</td>
   </tr>
   <tr>
     <td>Deskripsi</td>
@@ -467,11 +468,56 @@ Aplikasi Sistem Informasi TCari ini akan berfungi dengan spesifikasi :
   </tr>
 </table>
 
-<h4>3.1.9 Fungsi 8: Mengubah Data Diri</h4>
+<h4>3.1.8 Fungsi 8: Mengirimkan Pesan Balasan</h4>
 <table>
   <tr>
     <td>Kode</td>
     <td>UC-008</td>
+  </tr>
+  <tr>
+    <td>Nama Use Case</td>
+    <td>Mengirimkan Pesan Balasan</td>
+  </tr>
+  <tr>
+    <td>Deskripsi</td>
+    <td>Use Case ini memungkinkan pengguna untuk mengirimkan pesan balasan kepada pengguna lainnya</td>
+  </tr>
+  <tr>
+    <td>Aktor</td>
+    <td>User<br>Admin</td>
+  </tr>
+  
+  <tr>
+    <td>Kondisi Awal</td>
+    <td>Ada pesan yang telah diterima</td>
+  </tr>
+  <tr>
+    <td>Alur Normal:</td>
+    <td>
+      <ol><li>Pengguna masuk ke halaman Message</li>
+<li>Sistem menampilkan halaman Message</li>
+<li>Pengguna memilih halaman Inbox</li>
+<li>Pengguna memilih pesan yang akan dibalas.</li>
+<li>Pengguna mengisi pesan yang akan dikirim.</li>
+<li>Sistem menambahkan data ke dalam database dan sistem mengembalikan ke halaman Message.</li>
+</ol>
+    </td>
+  </tr>
+  <tr>
+    <td>Alur Alternatif:</td>
+  	<td>-</td>
+  </tr>
+  <tr>
+    <td>Kondisi Akhir</td>
+    <td>Pesan terkirim kepada pengguna yang dituju</td>
+  </tr>
+</table>
+
+<h4>3.1.10 Fungsi 9: Mengubah Data Diri</h4>
+<table>
+  <tr>
+    <td>Kode</td>
+    <td>UC-009</td>
   </tr>
   <tr>
     <td>Nama Use Case</td>
@@ -511,11 +557,11 @@ Aplikasi Sistem Informasi TCari ini akan berfungi dengan spesifikasi :
   </tr>
 </table>
 
-<h4>3.1.10 Fungsi 9: Membuat User Baru</h4>
+<h4>3.1.11 Fungsi 10: Membuat User Baru</h4>
 <table>
   <tr>
     <td>Kode</td>
-    <td>UC-009</td>
+    <td>UC-010</td>
   </tr>
   <tr>
     <td>Nama Use Case</td>
