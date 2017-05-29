@@ -517,7 +517,7 @@ Aplikasi Sistem Informasi TCari ini akan berfungi dengan spesifikasi :
 <table>
   <tr>
     <td>Kode</td>
-    <td>UC-008</td>
+    <td>UC-009</td>
   </tr>
   <tr>
     <td>Nama Use Case</td>
@@ -561,7 +561,7 @@ Aplikasi Sistem Informasi TCari ini akan berfungi dengan spesifikasi :
 <table>
   <tr>
     <td>Kode</td>
-    <td>UC-009</td>
+    <td>UC-010</td>
   </tr>
   <tr>
     <td>Nama Use Case</td>
@@ -605,7 +605,7 @@ Aplikasi Sistem Informasi TCari ini akan berfungi dengan spesifikasi :
 <table>
   <tr>
     <td>Kode</td>
-    <td>UC-010</td>
+    <td>UC-011</td>
   </tr>
   <tr>
     <td>Nama Use Case</td>
