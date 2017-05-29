@@ -452,8 +452,9 @@ Aplikasi Sistem Informasi TCari ini akan berfungi dengan spesifikasi :
     <td>Alur Normal:</td>
     <td>
       <ol><li>Pengguna masuk ke halaman Kirim Pesan</li>
-<li>Pengguna mengisi form yang ditampilkan dengan pesan dan pengguna yang dituju dan mengirimkan kembali ke sistem.</li>
-<li>Sistem menambahkan data ke dalam database dan sistem mengembalikan ke halaman Pesan.</li>
+<li>Pengguna mengisi form yang ditampilkan dengan pesan dan pengguna yang dituju.</li>
+<li>Pengguna menekan tombol kirim.</li>
+<li>Sistem menambahkan data ke dalam database.</li>
 </ol>
     </td>
   </tr>
