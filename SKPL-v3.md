@@ -39,24 +39,24 @@ Berikut adalah daftar definisi dan istilah penting yang digunakan dalam dokumen 
 <p>Penulisan dokumen SKPL ini menggunakan berbagai macam aturan penamaan dan penomoran yang berbeda-beda untuk beberapa bagian tertentu. Aturan penamaan dan penomoran yang digunakan berdasarkan hal/bagian tersebut adalah seperti yang tercantum pada Tabel 1 berikut ini.</p>
 <table >
 <tr>
-	<th> Hal/Bagian </th>
-	<th>Aturan Penomoran/Penamaan</th>
+  <th> Hal/Bagian </th>
+  <th>Aturan Penomoran/Penamaan</th>
 </tr>
 <tr>
-	<td>Kebutuhan Fungsional</td>
-	<td>SKPL-FXX : Menunjukkan kebutuhan fungsional ke-XX</td>
+  <td>Kebutuhan Fungsional</td>
+  <td>SKPL-FXX : Menunjukkan kebutuhan fungsional ke-XX</td>
 </tr>
 <tr>
-	<td>Kebutuhan Non Fungsional</td>
-	<td>SKPL-NFXX : Menunjukkan kebutuhan non fungsional ke-XX</td>
+  <td>Kebutuhan Non Fungsional</td>
+  <td>SKPL-NFXX : Menunjukkan kebutuhan non fungsional ke-XX</td>
 </tr>
 <tr>
-	<td>Ringkasan kebutuhan fungsional</td>
-	<td>SKPL-Fxxx dimana xxx adalah tiga digit bilangan bulat dimulai dari 000</td>
+  <td>Ringkasan kebutuhan fungsional</td>
+  <td>SKPL-Fxxx dimana xxx adalah tiga digit bilangan bulat dimulai dari 000</td>
 </tr>
 <tr>
-	<td>Ringkasan kebutuhan non-fungsional</td>
-	<td>SKPL-NFxxx dimana xxx adalah tiga digit bilangan bulat dimulai dari 000</td>
+  <td>Ringkasan kebutuhan non-fungsional</td>
+  <td>SKPL-NFxxx dimana xxx adalah tiga digit bilangan bulat dimulai dari 000</td>
 </tr>
 </table>
 
@@ -93,52 +93,53 @@ Perangkat Lunak SI TCari ini mempunyai beberapa fungsi utama, antara lain :
 <li>(SKPL-F5) Dapat menambah informasi barang temuan</li>
 <li>(SKPL-F6) Dapat mengubah informasi barang temuan </li>
 <li>(SKPL-F7) Dapat mengirimkan pesan </li>
-<li>(SKPL-F8) Dapat mengirimkan pesan balasan</li>
-<li>(SKPL-F9) Dapat mengubah data diri</li>
-<li>(SKPL-F10) Membuat user baru</li>
+<li>(SKPL-F8) Dapat membaca pesan</li>
+<li>(SKPL-F9) Dapat menghapus pesan</li>
+<li>(SKPL-F10) Dapat mengubah data diri</li>
+<li>(SKPL-F11) Dapat Membuat user baru</li>
 </ol>
 
 <h4>2.3 Karakteristik Pengguna</h4>
 Karakteristik pengguna dari Sistem Informasi TCari ini dijabarkan dalam table berikut :
 <table >
 <tr>
-	<th>Kategori Pengguna</th>
-	<th>Tugas</th>
-	<th>Hak Akses ke aplikasi</th>
-	<th>Kemampuan yang harus dimiliki</th>
+  <th>Kategori Pengguna</th>
+  <th>Tugas</th>
+  <th>Hak Akses ke aplikasi</th>
+  <th>Kemampuan yang harus dimiliki</th>
 </tr>
 <tr>
-	<td>User</td>
-	<td>Mengelola Sistem Informasi</td>
-	<td><ul>
-		<li>Mengelola informasi barang temuan</li>
-		<li>Mengelola informasi barang hilang</li>
-		<li>Melakukan pengiriman pesan</li>
-		<li>Mengubah data diri</li>
-	</ul></td>
-	<td><ul>
-		<li>Harus bisa mengoperasikan komputer</li>
-		<li>Harus bisa mengakses internet</li>
-		<li>Harus bisa mengoperasikan web</li>
-		<li>Harus Bisa Memanajemen Database</li>
-	</ul></td>
+  <td>User</td>
+  <td>Mengelola Sistem Informasi</td>
+  <td><ul>
+    <li>Mengelola informasi barang temuan</li>
+    <li>Mengelola informasi barang hilang</li>
+    <li>Melakukan pengiriman pesan</li>
+    <li>Mengubah data diri</li>
+  </ul></td>
+  <td><ul>
+    <li>Harus bisa mengoperasikan komputer</li>
+    <li>Harus bisa mengakses internet</li>
+    <li>Harus bisa mengoperasikan web</li>
+    <li>Harus Bisa Memanajemen Database</li>
+  </ul></td>
 </tr>
 <tr>
-	<td>Admin</td>
-	<td>Mengelola Sistem Informasi</td>
-	<td><ul>
-		<li>Mengelola informasi barang temuan</li>
-		<li>Mengelola informasi barang hilang</li>
-		<li>Melakukan pengiriman pesan</li>
-		<li>Mengubah data diri</li>
-		<li>Membuat user baru</li>
-	</ul></td>
-	<td><ul>
-		<li>Harus bisa mengoperasikan komputer</li>
-		<li>Harus bisa mengakses internet</li>
-		<li>Harus bisa mengoperasikan web</li>
-		<li>Harus Bisa Memanajemen Database</li>
-	</ul></td>
+  <td>Admin</td>
+  <td>Mengelola Sistem Informasi</td>
+  <td><ul>
+    <li>Mengelola informasi barang temuan</li>
+    <li>Mengelola informasi barang hilang</li>
+    <li>Melakukan pengiriman pesan</li>
+    <li>Mengubah data diri</li>
+    <li>Membuat user baru</li>
+  </ul></td>
+  <td><ul>
+    <li>Harus bisa mengoperasikan komputer</li>
+    <li>Harus bisa mengakses internet</li>
+    <li>Harus bisa mengoperasikan web</li>
+    <li>Harus Bisa Memanajemen Database</li>
+  </ul></td>
 </tr>
 </table>
 
@@ -153,16 +154,16 @@ Pengembangan Sistem Informasi TCari ini memiliki keterbatasan-keterbatasan yaitu
 
 <h4>2.5 Lingkungan Operasi</h4>
 Aplikasi Sistem Informasi TCari ini akan berfungi dengan spesifikasi :
-<ol><li>Platform sistem operasi	: Microsoft Windows 7/8/10</li>
-<li>Versi sistem operasi	: Windows Server 7/8/10</li>
-<li>DBMS			: MySQL</li>
-<li>Kerangka kerja		: HTML, CSS, PHP, JavaScript, dan XML</li></ol>
+<ol><li>Platform sistem operasi : Microsoft Windows 7/8/10</li>
+<li>Versi sistem operasi  : Windows Server 7/8/10</li>
+<li>DBMS      : MySQL</li>
+<li>Kerangka kerja    : HTML, CSS, PHP, JavaScript, dan XML</li></ol>
 
 <br>
 <h3>3 DESKRIPSI UMUM KEBUTUHAN</h3>
 <h4>3.1 Deskripsi Fungsional</h4>
 <h4>3.1.1 Use Case Diagram</h4>
-<img src="https://cloud.githubusercontent.com/assets/16316048/26069502/44a5814c-39cb-11e7-8f68-1540f111a839.png" />
+<img src="https://cloud.githubusercontent.com/assets/16316048/26559933/f5a2ba2a-44dc-11e7-9f0d-b27f0a2e0935.png" />
 
 <h4>3.1.2. Fungsi 1: Melihat Informasi Barang Hilang</h4>
 <table>
@@ -191,14 +192,14 @@ Aplikasi Sistem Informasi TCari ini akan berfungi dengan spesifikasi :
     <td>Alur Normal:</td>
     <td>
       <ol><li>Pengguna masuk ke halaman utama sistem informasi TCari</li>
-		<li>Sistem menampilkan pilihan menu yang dapat dilakukan di laman utama sistem informasi TCari</li>
-		<li>Pengguna memilih pilihan Tolong Temukan</li>
-		<li>Sistem menampilkan informasi barang hilang yang ada di database.</li></ol>
+    <li>Sistem menampilkan pilihan menu yang dapat dilakukan di laman utama sistem informasi TCari</li>
+    <li>Pengguna memilih pilihan Tolong Temukan</li>
+    <li>Sistem menampilkan informasi barang hilang yang ada di database.</li></ol>
     </td>
   </tr>
   <tr>
     <td>Alur Alternatif:</td>
-  	<td>  3a. Pengguna memasukkan kata kunci pencarian dalam kolom pencarian </td>
+    <td>  3a. Pengguna memasukkan kata kunci pencarian dalam kolom pencarian </td>
   </tr>
   <tr>
     <td>Kondisi Akhir</td>
@@ -241,7 +242,7 @@ Aplikasi Sistem Informasi TCari ini akan berfungi dengan spesifikasi :
   </tr>
   <tr>
     <td>Alur Alternatif:</td>
-  	<td>-</td>
+    <td>-</td>
   </tr>
   <tr>
     <td>Kondisi Akhir</td>
@@ -286,7 +287,7 @@ Aplikasi Sistem Informasi TCari ini akan berfungi dengan spesifikasi :
   </tr>
   <tr>
     <td>Alur Alternatif:</td>
-  	<td>-</td>
+    <td>-</td>
   </tr>
   <tr>
     <td>Kondisi Akhir</td>
@@ -329,7 +330,7 @@ Aplikasi Sistem Informasi TCari ini akan berfungi dengan spesifikasi :
   </tr>
   <tr>
     <td>Alur Alternatif:</td>
-  	<td>3a. Pengguna memasukkan kata kunci pencarian dalam kolom pencarian</td>
+    <td>3a. Pengguna memasukkan kata kunci pencarian dalam kolom pencarian</td>
   </tr>
   <tr>
     <td>Kondisi Akhir</td>
@@ -372,7 +373,7 @@ Aplikasi Sistem Informasi TCari ini akan berfungi dengan spesifikasi :
   </tr>
   <tr>
     <td>Alur Alternatif:</td>
-  	<td>-</td>
+    <td>-</td>
   </tr>
   <tr>
     <td>Kondisi Akhir</td>
@@ -416,7 +417,7 @@ Aplikasi Sistem Informasi TCari ini akan berfungi dengan spesifikasi :
   </tr>
   <tr>
     <td>Alur Alternatif:</td>
-  	<td>-</td>
+    <td>-</td>
   </tr>
   <tr>
     <td>Kondisi Akhir</td>
@@ -450,17 +451,16 @@ Aplikasi Sistem Informasi TCari ini akan berfungi dengan spesifikasi :
   <tr>
     <td>Alur Normal:</td>
     <td>
-      <ol><li>Pengguna masuk ke halaman Message</li>
-<li>Sistem menampilkan halaman Message</li>
-<li>Pengguna memilih halaman Kirim Message</li>
+      <ol><li>Pengguna masuk ke halaman Kirim Pesan</li>
 <li>Pengguna mengisi form yang ditampilkan dengan pesan dan pengguna yang dituju dan mengirimkan kembali ke sistem.</li>
-<li>Sistem menambahkan data ke dalam database dan sistem mengembalikan ke halaman Message.</li>
+<li>Sistem menambahkan data ke dalam database dan sistem mengembalikan ke halaman Pesan.</li>
 </ol>
     </td>
   </tr>
   <tr>
     <td>Alur Alternatif:</td>
-  	<td>-</td>
+    <td>&emsp;1.b. Pengguna memilih pesan yang akan dibalas<br>
+      &emsp;1.c. Pengguna barang memilih detail barang<br>
   </tr>
   <tr>
     <td>Kondisi Akhir</td>
@@ -468,7 +468,7 @@ Aplikasi Sistem Informasi TCari ini akan berfungi dengan spesifikasi :
   </tr>
 </table>
 
-<h4>3.1.8 Fungsi 8: Mengirimkan Pesan Balasan</h4>
+<h4>3.1.8 Fungsi 8: Membaca Pesan</h4>
 <table>
   <tr>
     <td>Kode</td>
@@ -476,11 +476,11 @@ Aplikasi Sistem Informasi TCari ini akan berfungi dengan spesifikasi :
   </tr>
   <tr>
     <td>Nama Use Case</td>
-    <td>Mengirimkan Pesan Balasan</td>
+    <td>Membaca Pesan</td>
   </tr>
   <tr>
     <td>Deskripsi</td>
-    <td>Use Case ini memungkinkan pengguna untuk mengirimkan pesan balasan kepada pengguna lainnya</td>
+    <td>Use Case ini memungkinkan pengguna untuk membaca pesan yang masuk</td>
   </tr>
   <tr>
     <td>Aktor</td>
@@ -494,26 +494,69 @@ Aplikasi Sistem Informasi TCari ini akan berfungi dengan spesifikasi :
   <tr>
     <td>Alur Normal:</td>
     <td>
-      <ol><li>Pengguna masuk ke halaman Message</li>
-<li>Sistem menampilkan halaman Message</li>
-<li>Pengguna memilih halaman Inbox</li>
-<li>Pengguna memilih pesan yang akan dibalas.</li>
-<li>Pengguna mengisi pesan yang akan dikirim.</li>
-<li>Sistem menambahkan data ke dalam database dan sistem mengembalikan ke halaman Message.</li>
+      <ol><li>Pengguna masuk ke halaman Pesan</li>
+<li>Sistem menampilkan halaman Pesan</li>
+<li>Pengguna memilih halaman Pesan Masuk</li>
+<li>Pengguna memilih pesan yang akan dibaca.</li>
+<li>Sistem menampilkan isi pesan.</li>
 </ol>
     </td>
   </tr>
   <tr>
     <td>Alur Alternatif:</td>
-  	<td>-</td>
+    <td>-</td>
   </tr>
   <tr>
     <td>Kondisi Akhir</td>
-    <td>Pesan terkirim kepada pengguna yang dituju</td>
+    <td>Data ditampilkan kepada pengguna</td>
   </tr>
 </table>
 
-<h4>3.1.10 Fungsi 9: Mengubah Data Diri</h4>
+<h4>3.1.8 Fungsi 9: Menghapus Pesan</h4>
+<table>
+  <tr>
+    <td>Kode</td>
+    <td>UC-008</td>
+  </tr>
+  <tr>
+    <td>Nama Use Case</td>
+    <td>Menghapus Pesan</td>
+  </tr>
+  <tr>
+    <td>Deskripsi</td>
+    <td>Use Case ini memungkinkan pengguna untuk menghapus pesan</td>
+  </tr>
+  <tr>
+    <td>Aktor</td>
+    <td>User<br>Admin</td>
+  </tr>
+  
+  <tr>
+    <td>Kondisi Awal</td>
+    <td>Memilih pesan yang akan dihapus</td>
+  </tr>
+  <tr>
+    <td>Alur Normal:</td>
+    <td>
+      <ol><li>Pengguna masuk ke halaman Pesan</li>
+<li>Sistem menampilkan halaman Pesan</li>
+<li>Pengguna memilih halaman Pesan Masuk</li>
+<li>Pengguna memilih pesan yang akan dihapus.</li>
+<li>Sistem menghapus pesan yang ada di database.</li>
+</ol>
+    </td>
+  </tr>
+  <tr>
+    <td>Alur Alternatif:</td>
+    <td>3a. Pengguna memilih halaman Pesan Terkirim</td>
+  </tr>
+  <tr>
+    <td>Kondisi Akhir</td>
+    <td>Pesan yang dipilih sudah terhapus</td>
+  </tr>
+</table>
+
+<h4>3.1.10 Fungsi 10: Mengubah Data Diri</h4>
 <table>
   <tr>
     <td>Kode</td>
@@ -549,7 +592,7 @@ Aplikasi Sistem Informasi TCari ini akan berfungi dengan spesifikasi :
   </tr>
   <tr>
     <td>Alur Alternatif:</td>
-  	<td>-</td>
+    <td>-</td>
   </tr>
   <tr>
     <td>Kondisi Akhir</td>
@@ -557,7 +600,7 @@ Aplikasi Sistem Informasi TCari ini akan berfungi dengan spesifikasi :
   </tr>
 </table>
 
-<h4>3.1.11 Fungsi 10: Membuat User Baru</h4>
+<h4>3.1.11 Fungsi 11: Membuat User Baru</h4>
 <table>
   <tr>
     <td>Kode</td>
@@ -592,7 +635,7 @@ Aplikasi Sistem Informasi TCari ini akan berfungi dengan spesifikasi :
   </tr>
   <tr>
     <td>Alur Alternatif:</td>
-  	<td>-</td>
+    <td>-</td>
   </tr>
   <tr>
     <td>Kondisi Akhir</td>
